@@ -1,1 +1,2 @@
     const SB_URL = 'https://ysetllalxmaxavwqepqg.supabase.co', SB_KEY ='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlzZXRsbGFseG1heGF2d3FlcHFnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNjMxMTgsImV4cCI6MjExMjczOTExOH0.Gero3C9gZEysEPlbsjcNg9Jq5l3qdx233MI095Ng8FE';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbx-MMsRujbJnL7ZFCsO2tfm_K-Mt1e8bT9qJKceYMDr6SXTtRhhG0G6BfwFMqV9ePN-/exec';
